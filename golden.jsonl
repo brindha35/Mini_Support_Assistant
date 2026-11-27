@@ -1,0 +1,13 @@
+
+{"ticket":"I was charged twice for my monthly subscription.","category":"Billing"}
+{"ticket":"I need a refund for my last payment.","category":"Billing"}
+{"ticket":"Please send me the invoice for this month.","category":"Billing"}
+{"ticket":"My payment failed but money was deducted.","category":"Billing"}
+{"ticket":"The application crashes whenever I open it.","category":"Technical"}
+{"ticket":"I am getting a server error when uploading files.","category":"Technical"}
+{"ticket":"The dashboard is loading very slowly.","category":"Technical"}
+{"ticket":"The export feature is not working properly.","category":"Technical"}
+{"ticket":"I forgot my password and cannot log in.","category":"Account"}
+{"ticket":"Please help me update my registered email address.","category":"Account"}
+{"ticket":"My account has been locked.","category":"Account"}
+{"ticket":"I want to change my account profile details.","category":"Account"}
